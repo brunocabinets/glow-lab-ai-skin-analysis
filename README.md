@@ -1,58 +1,180 @@
-# GLOW LAB - AI Skin Analysis Mobile App
+# 🌟 GLOW LAB - AI Skin Analysis Mobile App
 
-**Author:** Manus AI
-**Date:** September 20, 2025
+[![React](https://img.shields.io/badge/React-18.0+-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://reactjs.org/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-0.104+-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+[![Python](https://img.shields.io/badge/Python-3.9+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org/)
+[![OpenCV](https://img.shields.io/badge/OpenCV-4.8+-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)](https://opencv.org/)
+[![License](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](LICENSE)
 
-## 1. Project Overview
+> **AI-powered skin analysis mobile app for GLOW LAB Korean skincare spa. Features dark spot detection, personalized K-beauty product recommendations, and progress tracking using iPhone camera technology.**
 
-GLOW LAB is a sophisticated mobile application designed for the modern skincare enthusiast. It leverages the power of AI and the high-resolution cameras on the iPhone to provide users with a personalized skin analysis, focusing on the detection of dark spots and hyperpigmentation. The app offers curated Korean skincare product recommendations from the GLOW LAB catalog and allows users to track their skin's improvement over time.
+## 🎯 Features
 
-This project was developed to provide GLOW LAB's customers with a tool that is not only technologically advanced but also deeply rooted in the principles of Korean skincare, which emphasizes a proactive and personalized approach to skin health.
+- 🔬 **AI-Powered Skin Analysis** - Advanced computer vision for dark spot detection
+- 🛍️ **K-Beauty Recommendations** - Curated Korean skincare products
+- 📊 **Progress Tracking** - Visual improvement monitoring over time
+- 📱 **Mobile-First Design** - Optimized for iPhone camera capabilities
+- 🔒 **Privacy-First** - On-device image processing
+- 🎨 **Beautiful UI** - Korean beauty-inspired interface
 
-## 2. Features
+## 🚀 Quick Start
 
-*   **AI-Powered Skin Analysis:** Utilizes on-device machine learning to analyze skin images for dark spots, providing instant and private feedback.
-*   **Personalized Recommendations:** Offers a curated selection of GLOW LAB's Korean skincare products tailored to the user's specific skin concerns and type.
-*   **Progress Tracking:** Enables users to monitor their skin's journey, visualizing their improvement over time with historical data and progress reports.
-*   **User-Friendly Interface:** A beautifully designed and intuitive interface that makes skincare analysis and product discovery a delightful experience.
-*   **Secure and Private:** Prioritizes user privacy by performing analysis on the device and ensuring all data is handled securely.
+### Prerequisites
 
-## 3. Technology Stack
+- Node.js 18+
+- Python 3.9+
+- Git
 
-The GLOW LAB application is built on a modern and scalable technology stack, ensuring a high-performance and reliable user experience.
+### Installation
 
-| Component | Technology | Description |
-|---|---|---|
-| **Frontend** | React, Vite, Tailwind CSS, shadcn/ui | A responsive and interactive web-based prototype of the mobile app. |
-| **Backend** | Python, FastAPI, PostgreSQL | A high-performance backend for managing user data, product catalogs, and the recommendation engine. |
-| **Image Analysis** | Python, OpenCV, Core ML | A sophisticated engine for detecting dark spots and other skin concerns from images. |
-| **Deployment** | Docker, AWS (recommended) | The application is designed to be containerized for easy deployment on cloud platforms. |
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/brunocabinets/glow-lab-ai-skin-analysis.git
+   cd glow-lab-ai-skin-analysis
+   ```
 
-## 4. Project Structure
+2. **Install frontend dependencies**
+   ```bash
+   npm install
+   ```
+
+3. **Install Python dependencies**
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+4. **Start the development servers**
+   
+   Frontend (React):
+   ```bash
+   npm run dev
+   ```
+   
+   Backend (FastAPI):
+   ```bash
+   python backend_server.py
+   ```
+
+5. **Open your browser**
+   - Frontend: http://localhost:5173
+   - Backend API: http://localhost:8000
+   - API Documentation: http://localhost:8000/docs
+
+## 🏗️ Architecture
 
 ```
-glow-lab-app/
-├── public/                     # Static assets for the React app
-├── src/                        # React app source code
-│   ├── assets/                 # Images and other assets
-│   ├── components/             # React components
-│   ├── App.jsx                 # Main application component
-│   └── ...
-├── skin_analysis_engine.py     # Python script for the image analysis engine
-├── backend_server.py           # FastAPI backend server
-├── README.md                   # This file
-├── DEPLOYMENT.md               # Deployment guide
-├── API.md                      # API documentation
-└── ...
+┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐
+│   React App     │    │   FastAPI       │    │   OpenCV        │
+│   (Frontend)    │◄──►│   (Backend)     │◄──►│   (Analysis)    │
+│                 │    │                 │    │                 │
+│ • UI Components │    │ • REST APIs     │    │ • Image Proc.   │
+│ • State Mgmt    │    │ • Data Models   │    │ • ML Models     │
+│ • Routing       │    │ • Auth & Valid. │    │ • Algorithms    │
+└─────────────────┘    └─────────────────┘    └─────────────────┘
 ```
 
-## 5. Documentation
+## 📱 iPhone Camera Integration
 
-*   **[Technical Specification](glow_lab_technical_specification.md):** A detailed document outlining the system architecture and technical design of the application.
-*   **[Deployment Guide](DEPLOYMENT.md):** Step-by-step instructions for deploying the backend server and the frontend application.
-*   **[API Documentation](API.md):** A comprehensive guide to the API endpoints and their usage.
+The app maximizes iPhone camera capabilities:
 
-## 6. Getting Started
+- **Hardware Support**: iPhone 11+ with 12MP-48MP cameras
+- **Vision Framework**: Apple's native computer vision APIs
+- **TrueDepth Camera**: Enhanced facial analysis capabilities
+- **On-Device Processing**: Privacy-preserving local analysis
+- **Real-Time Feedback**: Live preview and guidance
 
-To get started with the GLOW LAB application, please refer to the [Deployment Guide](DEPLOYMENT.md) for instructions on how to set up and run the project.
+## 🧪 Skin Analysis Technology
 
+### Detection Capabilities
+- Dark spots and hyperpigmentation
+- Skin tone classification (Fitzpatrick scale)
+- Severity assessment (mild/moderate/severe)
+- Confidence scoring for reliability
+
+### Technical Implementation
+- **Color Space Analysis**: RGB, HSV, LAB processing
+- **Adaptive Thresholding**: Dynamic spot detection
+- **Morphological Operations**: Noise reduction and refinement
+- **Face Detection**: Haar cascade classifiers
+
+## 🛍️ Korean Skincare Integration
+
+### Featured Brands
+- **AXIS-Y** - Niacinamide serums and treatments
+- **Goodal** - Vitamin C and brightening products
+- **SKIN1004** - Centella-based gentle formulations
+- **Haruharu Wonder** - Tranexamic acid solutions
+- **ROUND LAB** - Multi-active brightening serums
+
+### Recommendation Engine
+- Ingredient-based matching
+- Skin type compatibility
+- Budget optimization
+- Efficacy prioritization
+
+## 📊 API Endpoints
+
+| Endpoint | Method | Description |
+|----------|--------|-------------|
+| `/api/analysis/upload` | POST | Upload image for analysis |
+| `/api/analysis/{id}/recommendations` | GET | Get product recommendations |
+| `/api/users/{id}/progress` | GET | Retrieve progress data |
+| `/api/products` | GET | List all products |
+| `/docs` | GET | Interactive API documentation |
+
+## 🐳 Docker Deployment
+
+### Using Docker Compose
+
+```bash
+# Build and start all services
+docker-compose up --build
+
+# Run in background
+docker-compose up -d
+```
+
+### Individual Containers
+
+```bash
+# Backend
+docker build -t glow-lab-backend .
+docker run -p 8000:8000 glow-lab-backend
+
+# Frontend
+docker build -f Dockerfile.frontend -t glow-lab-frontend .
+docker run -p 3000:3000 glow-lab-frontend
+```
+
+## 📚 Documentation
+
+- **[Technical Specification](glow_lab_technical_specification.md)** - System architecture and design
+- **[API Documentation](API.md)** - Complete API reference
+- **[Deployment Guide](DEPLOYMENT.md)** - Production deployment instructions
+
+## 🤝 Contributing
+
+1. Fork the repository
+2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
+
+## 📄 License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## 🙏 Acknowledgments
+
+- Korean skincare industry for inspiration and product knowledge
+- OpenCV community for computer vision tools
+- React and FastAPI teams for excellent frameworks
+- Apple for Vision framework and camera technology
+
+## 📞 Support
+
+For questions and support, please open an issue on GitHub or contact the development team.
+
+---
+
+**Built with ❤️ by Manus AI for GLOW LAB**
