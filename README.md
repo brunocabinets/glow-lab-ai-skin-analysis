@@ -60,6 +60,22 @@
    - Backend API: http://localhost:8000
    - API Documentation: http://localhost:8000/docs
 
+## 📱 Run on iPhone (Xcode)
+
+The `ios/` folder is a ready-to-open Xcode project (built with [Capacitor](https://capacitorjs.com/)) that wraps the web app as a native iPhone app. The web app is already bundled inside it, so a Mac needs only Xcode 26 or newer.
+
+1. Open `ios/App/App.xcodeproj` in Xcode.
+2. Wait for "Resolving Package Dependencies" to finish (first time only; it needs internet).
+3. Pick an iPhone simulator in the toolbar at the top and press ▶ (Run).
+
+To run on a real iPhone, select the **App** target → **Signing & Capabilities**, choose your Apple ID under **Team**, plug in the phone and press ▶.
+
+After changing the web code, refresh the copy inside the Xcode project:
+
+```bash
+npm run ios:sync
+```
+
 ## 🏗️ Architecture
 
 ```

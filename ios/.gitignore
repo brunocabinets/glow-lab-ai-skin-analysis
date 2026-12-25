@@ -1,0 +1,12 @@
+App/build
+App/Pods
+App/output
+DerivedData
+xcuserdata
+
+# Cordova plugins for Capacitor
+capacitor-cordova-ios-plugins
+
+# The bundled web app (App/App/public) and the generated config files are
+# committed on purpose, so the project opens and runs in Xcode without Node.
+# Refresh them with `npm run ios:sync` after changing the web code.

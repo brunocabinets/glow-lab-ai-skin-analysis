@@ -443,7 +443,16 @@ function App() {
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-pink-50 via-white to-purple-50">
-      <div className="max-w-md mx-auto p-4">
+      {/* Keep content clear of the iPhone notch and home indicator */}
+      <div
+        className="max-w-md mx-auto"
+        style={{
+          paddingTop: 'calc(1rem + env(safe-area-inset-top))',
+          paddingRight: 'calc(1rem + env(safe-area-inset-right))',
+          paddingBottom: 'calc(1rem + env(safe-area-inset-bottom))',
+          paddingLeft: 'calc(1rem + env(safe-area-inset-left))',
+        }}
+      >
         {renderCurrentView()}
       </div>
     </div>
